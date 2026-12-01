@@ -53,7 +53,7 @@ sections:
 
   - heading: "12. Product and Service Descriptions"
     content:
-      - "We strive to ensure that all product and service descriptions are accurate; however, we do not warrant that descriptions or other content on the Site are error-free or complete. If a service you purchase from us is not as described, your sole remedy is to cancel your service by contacting us at azulintegritycpa@gmail.com or (904) 476-4732."
+      - "We strive to ensure that all product and service descriptions are accurate; however, we do not warrant that descriptions or other content on the Site are error-free or complete. If a service you purchase from us is not as described, your sole remedy is to cancel your service by contacting us at info@azulcpa.com or (904) 476-4732."
 
   - heading: "13. Limitation of Liability; Indemnification"
     content:
