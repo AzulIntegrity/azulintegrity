@@ -1,6 +1,6 @@
 ---
 key: "accounting"
-title: "CFO Fractional Services"
+title: "Fractional CFO Services"
 displayTitle: "💰 Accounting/CPA"
 content:
   description: "Professional CPA services to take your financial management to the next level."
