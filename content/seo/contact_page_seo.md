@@ -1,6 +1,6 @@
 ---
 title: "Contact Azul Integrity CPA | Professional Accounting Services"
-description: "Get in touch with Heather Duran, CPA at Azul Integrity. Professional accounting, bookkeeping, payroll, and tax services for small businesses. Licensed CPA in Florida and New Mexico."
+description: "Get in touch with Heather Duran, CPA at Azul Integrity. Professional accounting, bookkeeping, tax services, tax advisory, and CFO fractional services for small businesses and individuals. Licensed CPA in Florida and New Mexico."
 flexible_keywords:
   - "contact CPA"
   - "Heather Duran CPA"
