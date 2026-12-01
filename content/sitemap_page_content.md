@@ -6,7 +6,7 @@ sections:
         url: "/"
       - title: "Services"
         url: "/services"
-        description: "Professional accounting, bookkeeping, payroll, and tax services"
+        description: "Professional accounting, bookkeeping, fractional CFO, and tax services"
       - title: "About"
         url: "/about"
       - title: "Contact"
@@ -17,7 +17,7 @@ sections:
       - title: "Tax Preparation Services"
       - title: "Bookkeeping Services"
       - title: "Business Consulting"
-      - title: "Payroll Services"
+      - title: "Fractional CFO Services"
       - title: "QuickBooks Setup & Training"
   
   - section_title: "Legal & Information"
