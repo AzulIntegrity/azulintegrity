@@ -25,7 +25,7 @@ services:
       - "Prepare and electronically file federal and state income tax returns."
       - "Prepare self-employment, independent contractor, and rental activity."
       - "Report investment activity, including stock sales, capital gains and other taxable transactions."
-  - title: "Small Business & Individual Taxes"
+  - title: "Small Business Taxes"
     key: "taxes"
     heading: "Compliance with Confidence"
     description: "Ensure your federal and state filings are handled accurately and on time."
