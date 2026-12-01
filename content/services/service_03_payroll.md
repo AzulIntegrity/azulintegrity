@@ -1,19 +1,19 @@
 ---
-key: "payroll"
-title: "Payroll Processing Services"
-displayTitle: "💸 Payroll"
+key: "individual-taxes"
+title: "Individual Tax Preparation & Planning"
+displayTitle: "💸 Individual Taxes"
 content:
-  description: "Complete payroll solutions from setup to ongoing processing."
+  description: "Professional tax preparation and planning services designed to help individuals and families file accurately, maximize tax savings, and gain peace of mind."
   whatWeDo:
-    - "Manage employee onboarding for payroll."
-    - "Process payroll runs with direct deposit and tax filings."
-    - "Prepare and file year-end 1099 forms for contractors."
-    - "Provide full-service payroll lifecycle management."
+    - "Prepare and electronically file federal and state income tax returns."
+    - "Identify deductions, credits, and tax-savings opportunities tailored to your situation."
+    - "Provide proactive tax planning to help reduce future tax liability."
+    - "Assist with IRS notices, tax questions, and year-round support."
   packages:
-    - name: "Pay Roots Setup"
-      description: "Complete payroll system setup and initial configuration for employees."
-    - name: "Clarity Pay Runs"
-      description: "Ongoing payroll processing; billed per payroll run plus a per‑employee fee. Includes direct deposit and tax filings."
-    - name: "1099 Essentials"
-      description: "Year‑end 1099 preparation."
+    - name: "Essential Tax Return"
+      description: "Preparation and filing of individual federal and state income tax returns."
+    - name: "Tax Planning & Strategy"
+      description: "Personalized tax planning to help minimize taxes and avoid unexpected tax bills."
+    - name: "IRS & Tax Notice Assistance"
+      description: "Guidance and support for responding to IRS and state tax notices."
 ---
