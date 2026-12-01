@@ -2,7 +2,7 @@
 contact:
   name: "Heather Duran, CPA"
   company: "Azul Integrity Accounting Services LLC"
-  email: "azulintegritycpa@gmail.com"
+  email: "heather@azulcpa.com"
   phone: "(904) 476-4732"
 biography:
   - "With over 25 years of corporate accounting experience, I bring deep expertise in financial management, compliance, and strategic business guidance to small business owners who need reliable, professional support."
